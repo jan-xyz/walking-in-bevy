@@ -135,7 +135,8 @@ Both binaries compose a `PluginGroup` from the shared plugins plus their own cra
   model (`PlayerModel`) is purely cosmetic and reparented as a child on every model swap.
 - Dependency updates are grouped in `.github/dependabot.yml`: all `bevy*`/`avian*`/`iyes*`/`leafwing*`/`lightyear*`
   crates are bumped together as one group (monthly) since they need to stay version-compatible;
-  rust-toolchain and GitHub Actions are separate monthly groups.
+  remaining Cargo patch updates are grouped as `rust-patch`; rust-toolchain and GitHub Actions are separate monthly
+  updates (Actions patch updates grouped as `actions-patch`).
 - `make run` launches the server (`run: cargo run --bin server` in the `Makefile`); bare
   `cargo run` doesn't work from the workspace root (virtual manifest, multiple binaries).
 

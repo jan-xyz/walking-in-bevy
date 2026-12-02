@@ -15,6 +15,10 @@ updates:
           - "iyes*"
           - "leafwing*"
           - "lightyear*"
+      # Dependencies not matched by the group above (first match wins).
+      rust-patch:
+        update-types:
+          - "patch"
     schedule:
       interval: "monthly"
   - package-ecosystem: "rust-toolchain"
@@ -23,5 +27,9 @@ updates:
       interval: "monthly"
   - package-ecosystem: "github-actions"
     directory: "/"
+    groups:
+      actions-patch:
+        update-types:
+          - "patch"
     schedule:
       interval: "monthly"
